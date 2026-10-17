@@ -12,6 +12,7 @@ def census(root):
     biggest_size = -1
 
     for dirpath, dirnames, filenames in os.walk(root):
+        print(dirpath, dirnames, filenames)
         for name in filenames:
             path = os.path.join(dirpath, name)
             size = os.path.getsize(path)

@@ -1,7 +1,8 @@
 # 
 # Python Problem Solver
-# Week 15 Example 4: Spider Web
+# Week 15 Example 3: Spider Web
 #
+
 import turtle, random
 
 window = turtle.Screen()

@@ -1,6 +1,6 @@
 # 
 # Python Problem Solver
-# Week 15 Example 3: Octal numbers
+# Week 16 Example 2: Octal numbers
 #
 
 with open("octal.txt","r") as f:

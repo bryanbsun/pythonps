@@ -1,6 +1,6 @@
 # 
 # Python Problem Solver
-# Week 14 Example 3: Level Ground (2022 AIO P2) 
+# Week 15 Example 1: Level Ground (2022 AIO P2) 
 #
 
 N = 0
@@ -13,16 +13,16 @@ N = int(input().strip())
 # Read the altitudes.
 A = list(map(int, input().strip().split()))
 
-lastheight = 0
+lastalt = 0
 intensity = 0
 
-for height in A:
-    if height  == lastheight:
-        intensity += height
+for alt in A:
+    if alt  == lastalt:
+        intensity += alt
     else: 
-        intensity = height
+        intensity = alt
     answer = max(answer, intensity)
-    lastheight = height
+    lastalt = alt 
 
 # Write the answer.
 print(answer)

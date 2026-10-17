@@ -27,7 +27,7 @@ def sieve(n):
    return primes
 
 # Main program starts here
-n = 100
+n = 10000
 primes = sieve(n)
 print("Prime numbers up to " + str(n) + ":")
 for prime in primes:
